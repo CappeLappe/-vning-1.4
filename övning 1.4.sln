@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "övning 1.4", "övning 1.4\övning 1.4.csproj", "{037449AC-C43C-4AF1-90E8-3C809C59D2C0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{037449AC-C43C-4AF1-90E8-3C809C59D2C0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{037449AC-C43C-4AF1-90E8-3C809C59D2C0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{037449AC-C43C-4AF1-90E8-3C809C59D2C0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{037449AC-C43C-4AF1-90E8-3C809C59D2C0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D4CA8918-A624-4EB0-B55B-63C5F01D23C0}
+	EndGlobalSection
+EndGlobal
